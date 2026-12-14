@@ -1,5 +1,5 @@
-import { day01 } from './days/day01';
-// import { day02 } from './days/day02';
+// import { day01 } from './days/day01';
+ import { day02 } from './days/day02';
 // import { day03 } from './days/day03';
 // import { day04 } from './days/day04';
 // import { day05 } from './days/day05';
@@ -21,5 +21,5 @@ import { day01 } from './days/day01';
 // day05.printResult();
 // day04.printResult();
 // day03.printResult();
-// day02.printResult();
-day01.printResult();
+day02.printResult();
+// day01.printResult();
